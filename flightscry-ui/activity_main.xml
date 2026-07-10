@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        tools:context=".MainActivity">
+
+        <LinearLayout
+            android:id="@+id/rootColumn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Flight information card -->
+            <net.skyscanner.backpack.card.BpkCardView
+                android:id="@+id/flightInfoCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cornerStyle="large"
+                app:elevationStyle="default">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/flightInfoLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Flight"
+                        style="@style/bpkTextSubheading" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/flightNumberText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="BA1326"
+                        style="@style/bpkTextHeading1" />
+
+                </LinearLayout>
+
+            </net.skyscanner.backpack.card.BpkCardView>
+
+            <!-- Departure card -->
+            <net.skyscanner.backpack.card.BpkCardView
+                android:id="@+id/departureCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cornerStyle="large"
+                app:elevationStyle="default">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/departureLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Departure"
+                        style="@style/bpkTextHeading1" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/departureAirportCode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="LHR"
+                        style="@style/bpkTextHeading2" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/departureTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="14:35"
+                        style="@style/bpkTextBodyDefault" />
+
+                </LinearLayout>
+
+            </net.skyscanner.backpack.card.BpkCardView>
+
+            <!-- Arrival card -->
+            <net.skyscanner.backpack.card.BpkCardView
+                android:id="@+id/arrivalCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cornerStyle="large"
+                app:elevationStyle="default">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/arrivalLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Arrival"
+                        style="@style/bpkTextHeading1" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/arrivalAirportCode"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="JFK"
+                        style="@style/bpkTextHeading2" />
+
+                    <net.skyscanner.backpack.text.BpkText
+                        android:id="@+id/arrivalTime"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="17:50"
+                        style="@style/bpkTextBodyDefault" />
+
+                </LinearLayout>
+
+            </net.skyscanner.backpack.card.BpkCardView>
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>
